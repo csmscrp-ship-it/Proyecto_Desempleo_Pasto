@@ -1,0 +1,5 @@
+Hiperparámetro,Valores explorados,Mejor valor
+k,"[4, 6, 'all']",all
+n_estimators,"[100, 200]",100
+max_depth,"[6, 10, None]",None
+min_samples_leaf,"[5, 20]",5

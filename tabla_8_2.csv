@@ -1,0 +1,11 @@
+Variable,Fórmula,Tipo,Pasa al modelo
+edad,edad = P6040,Original,Sí
+mujer,1 si P3271 = 2; 0 en otro caso,Recodificada,Sí
+nivel_educativo,P3042; el código 99 pasa a faltante (imputación por mediana),Recodificada,Sí
+joven,1 si 14 ≤ edad ≤ 28; 0 en otro caso,Construida,Sí
+edad_cuadrado,edad² / 100,Construida,Sí
+educ_superior,1 si 8 ≤ P3042 ≤ 13; 0 en otro caso,Construida,Sí
+mujer_joven,mujer × joven,Construida,Sí
+anio,año de la encuesta,Construida,Sí
+mes_sen,sen(2π·MES/12),Construida,Sí
+mes_cos,cos(2π·MES/12),Construida,Sí
