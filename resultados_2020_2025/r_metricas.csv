@@ -1,0 +1,11 @@
+Métrica,Valor
+F1-macro,0.5495877882349277
+IC95 inferior,0.5408087123687535
+IC95 superior,0.5577831492392231
+AUC-ROC,0.6422044661190428
+PR-AUC,0.20484686946039354
+Prevalencia en prueba,0.12194001443853777
+Precisión (desocupado),0.2013937282229965
+Sensibilidad (desocupado),0.4666307857911733
+F1-macro línea base,0.4675356443947442
+McNemar p (vs línea base),0.0

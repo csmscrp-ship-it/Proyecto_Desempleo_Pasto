@@ -1,0 +1,12 @@
+Recurso,Valor
+Sistema operativo,Linux-6.6.159+-x86_64-with-glibc2.39
+Procesador,Intel(R) Xeon(R) CPU @ 2.20GHz
+Núcleos lógicos,2
+RAM total (GB),12.7
+Memoria pico del proceso principal (GB),0.34
+GPU disponible,Ninguna
+Python,3.13.18
+scikit-learn,1.6.1
+XGBoost,3.4.1
+SHAP,0.54.1
+Tiempo GridSearchCV (s),521.9

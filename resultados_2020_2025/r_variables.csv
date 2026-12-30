@@ -1,0 +1,11 @@
+Variable,Fórmula,Tipo,Pasa al modelo
+edad,edad = P6040,Original,Sí
+mujer,"1 si sexo = 2 (P6020 en 2020-2021, P3271 desde 2022)",Recodificada,Sí
+nivel_educativo,Nivel 1 a 6 armonizado de P6210 (2020-2021) y P3042 (desde 2022); faltantes con mediana,Recodificada,Sí
+joven,1 si 14 ≤ edad ≤ 28; 0 en otro caso,Construida,Sí
+edad_cuadrado,edad² / 100,Construida,Sí
+educ_superior,1 si nivel = 6 (superior); 0 en otro caso,Construida,Sí
+mujer_joven,mujer × joven,Construida,Sí
+anio,año de la encuesta,Construida,Sí
+mes_sen,sen(2π·MES/12),Construida,Sí
+mes_cos,cos(2π·MES/12),Construida,Sí

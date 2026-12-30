@@ -1,0 +1,8 @@
+Concepto,Valor
+Verdaderos negativos,9941.0
+Falsos positivos,3438.0
+Falsos negativos,991.0
+Verdaderos positivos,867.0
+Verificaciones necesarias (VP+FP),4305.0
+Verificaciones por desocupado hallado,5.0
+Horas en falsos positivos (30 min c/u),1719.0
